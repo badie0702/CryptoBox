@@ -21,11 +21,14 @@ Il faut Python 3.
 4. Décalage = cette lettre - E, ce qui donne une lettre de la clé.
 
 Longueur inconnue : on essaie L de 2 à 10 et on garde la plus petite
-qui donne un texte lisible.<img width="410" height="77" alt="image" src="https://github.com/user-attachments/assets/a83fc6cd-00de-437c-aba3-f658b4fe1ef5" />
+qui donne un texte lisible.
 
 <img width="819" height="154" alt="image" src="https://github.com/user-attachments/assets/ef81ba0b-7e49-4ab5-8ed5-c3fe45570a0c" />
 
 <img width="810" height="421" alt="image" src="https://github.com/user-attachments/assets/4ab137e1-7069-4d83-9ce7-fc8730672223" />
+
+<img width="706" height="283" alt="image" src="https://github.com/user-attachments/assets/4701e8f9-19d8-4748-9f8c-d40b8142b0e3" />
+
 
 
 
