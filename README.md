@@ -55,7 +55,7 @@ Seul TAMARIN dépasse le seuil.
 ![Coupable](coupable_annote.png)
 
 ### Tous les scores
-.317  suspects\ACACIA.png
+0.317  suspects\ACACIA.png
 0.324  suspects\AMANDE.png
 0.353  suspects\ANIS.png
 0.314  suspects\BAMBOU.png
