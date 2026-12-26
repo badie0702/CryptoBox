@@ -30,5 +30,11 @@ qui donne un texte lisible.
 <img width="706" height="283" alt="image" src="https://github.com/user-attachments/assets/4701e8f9-19d8-4748-9f8c-d40b8142b0e3" />
 
 
-
+## TP 3 : RSA et SHA-256
+Lancer : `python rsa_sha.py`
+- Clés : n = p*q, phi = (p-1)*(q-1), d trouvé en essayant 1, 2, 3...
+- puissance_mod : on multiplie e fois en réduisant modulo n.
+- Casse : on cherche le plus petit diviseur de n pour obtenir p et q.
+- SHA-256 : avec hashlib (texte, fichier, comparaison de deux fichiers).
+- Mot de passe : on essaie de AAAA à ZZZZ et on compare les empreintes.
 
