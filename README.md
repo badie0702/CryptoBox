@@ -37,4 +37,7 @@ Lancer : `python rsa_sha.py`
 - Casse : on cherche le plus petit diviseur de n pour obtenir p et q.
 - SHA-256 : avec hashlib (texte, fichier, comparaison de deux fichiers).
 - Mot de passe : on essaie de AAAA à ZZZZ et on compare les empreintes.
+<img width="332" height="216" alt="image" src="https://github.com/user-attachments/assets/39c22888-f13e-4078-bd83-c5195a49d9c3" />
+<img width="1150" height="817" alt="image" src="https://github.com/user-attachments/assets/16b68227-fe5e-4e2b-9c61-617a68b28940" />
+
 
